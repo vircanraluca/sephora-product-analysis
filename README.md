@@ -1,4 +1,3 @@
-# sephora-product-analysis
 # Sephora Product Analysis
 
 A machine learning project that predicts the price of Sephora products
